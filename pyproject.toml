@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"
+asyncio_mode = "auto"
+
+[project]
+name = "llm-redteam-evaluation-platform"
+version = "1.0.0"
+description = "Internal AI security platform for automated LLM red-team evaluation, security scoring, and defense benchmarking."
+requires-python = ">=3.12"
